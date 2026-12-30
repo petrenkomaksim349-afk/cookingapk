@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "hdWRL0cUNRIbQ6OhlVh0/c3VKRHsRudqrS5egA3hpqRXLEfanBBWyqWcrSwyq+zg61Wd3ZbFFBsAhNUOCiSbCw==",
+  "success": false,
+  "projectFilePath": "C:\\Users\\masia\\Downloads\\Telegram Desktop\\cookingapk\\cookingapk\\cookingapk.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1012",
+      "level": "Error",
+      "message": "Для некоторых целевых платформ отсутствует требуемая версия, несмотря на то, что указана платформа: net10.0-android."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="cookingapk.DetailPage">
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="10">
+            <Image x:Name="Photo" HeightRequest="240" Aspect="AspectFill" />
+            <Label x:Name="TitleLabel" FontSize="24" FontAttributes="Bold" />
+            <Label x:Name="MetaLabel" TextColor="Gray" />
+            <ActivityIndicator x:Name="Busy" IsRunning="True" HorizontalOptions="Start" />
+            <Label x:Name="IngredientsHeader" FontSize="20" FontAttributes="Bold" />
+            <Label x:Name="IngredientsLabel" />
+            <Label x:Name="InstructionsHeader" FontSize="20" FontAttributes="Bold" />
+            <Label x:Name="InstructionsLabel" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

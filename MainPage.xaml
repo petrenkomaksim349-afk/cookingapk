@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="cookingapk.MainPage"
+             Title="Кулінарні рецепти">
+    <Grid RowDefinitions="Auto,*" Padding="12" RowSpacing="8">
+        <SearchBar x:Name="Search" Grid.Row="0"
+                   SearchButtonPressed="OnSearch" />
+
+        <CollectionView x:Name="List" Grid.Row="1"
+                        SelectionMode="Single"
+                        SelectionChanged="OnSelected">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid ColumnDefinitions="90,*" ColumnSpacing="12" Padding="0,6">
+                        <Image Source="{Binding Image}" WidthRequest="90" HeightRequest="90"
+                               Aspect="AspectFill" />
+                        <VerticalStackLayout Grid.Column="1" VerticalOptions="Center">
+                            <Label Text="{Binding Title}" FontSize="18" FontAttributes="Bold" />
+                            <Label Text="{Binding Category}" FontSize="13" TextColor="Gray" />
+                        </VerticalStackLayout>
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <ActivityIndicator x:Name="Busy" Grid.Row="1" IsRunning="False"
+                           HorizontalOptions="Center" VerticalOptions="Center" />
+    </Grid>
+</ContentPage>
